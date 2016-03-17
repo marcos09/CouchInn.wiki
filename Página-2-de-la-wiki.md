@@ -1,2 +1,3 @@
-Acá tenemos la 2° página de la wiki 09:02PM
-09:03hs. Seguímos en la wiki
+**# Documentación del Proyecto**
+
+Página en la que se irá incorporando la documentación del proyecto.

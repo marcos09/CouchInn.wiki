@@ -1,0 +1,13 @@
+# Itt
+
+----
+Desarrollo de sistema que conecta gente que quiere ofrecer un espacio en su hogar para alojar a viajeros
+sobre plataforma web.
+----
+
+### Integrantes:
+
+* Iriarte Marcos
+* Taus Johana 
+* Torres Lucia 
+

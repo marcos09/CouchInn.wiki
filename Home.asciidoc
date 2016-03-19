@@ -7,7 +7,7 @@ alojar a viajeros sobre plataforma web.
 
 ### Integrantes:
 
-* Iriarte Marcos
-* Taus Johana 
-* Torres Lucia 
+* https://github.com/marcos09[Iriarte Marcos ]
+* https://github.com/yatotaus[Taus Johana]
+* https://github.com/torresclucia[Torres Lucia]
 

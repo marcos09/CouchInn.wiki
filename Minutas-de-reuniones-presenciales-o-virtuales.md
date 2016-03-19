@@ -1,2 +1,8 @@
-Página en la que se irá incorporando las minutas generadas en reuniones, tanto presenciales como virtuales.
+##### Página en la que se irá incorporando las minutas generadas en reuniones, tanto presenciales como virtuales.
 
+
+* [Caracteristicas mínimas del sistema](https://github.com/marcos09/CouchInn/blob/master/Caracteristicas%20requeridas.docx)
+
+* Preguntas y respuestas: 
+
+            

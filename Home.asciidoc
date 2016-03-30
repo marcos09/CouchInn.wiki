@@ -1,12 +1,12 @@
 # CouchInn
+
 ----
 Desarrollo de sistema que conecta gente que quiere ofrecer un espacio en su hogar para 
 alojar a viajeros sobre plataforma web.
 ----
 
-### Integrantes:
+## Integrantes:
 
-* https://github.com/marcos09[Iriarte Marcos ]
+ * https://github.com/marcos09[Iriarte Marcos ]
 * https://github.com/yatotaus[Taus Johana]
 * https://github.com/torresclucia[Torres Lucia]
-

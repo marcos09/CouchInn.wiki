@@ -6,8 +6,8 @@
 * Primer reunión: 
 
          Durante la primer reunión se obtuvieron característica y funcionalidades que se
-         deseaba que estén presentes en el sistema a desarrollar. Así como también se comentaron 
-         las funcionalidades actuales y la descripción de CouchInn.
+         deseaba que estén presentes en el sistema a desarrollar. Así como también se 
+         comentaron las funcionalidades actuales y la descripción de CouchInn.
   1.         [Entrevista, preguntas y respuestas](https://github.com/marcos09/CouchInn/blob/master/Entrevista.docx)
 
 * Segunda reunión:

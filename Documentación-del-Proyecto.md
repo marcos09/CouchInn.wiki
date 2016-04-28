@@ -1,4 +1,5 @@
 Página en la que se irá incorporando la documentación del proyecto.
+_Contraseña enviada por slack_
 
 #Entrega 1
 
@@ -10,4 +11,3 @@ Página en la que se irá incorporando la documentación del proyecto.
 
 [Entrega 2 DER](https://github.com/marcos09/CouchInn/blob/master/Dise%C3%B1o%20de%20Datos.doc)
 
-_Contraseña enviada por slack_

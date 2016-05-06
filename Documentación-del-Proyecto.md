@@ -11,3 +11,6 @@ _Contraseña enviada por slack_
 
 [Entrega 2 DER](https://github.com/marcos09/CouchInn/blob/master/Dise%C3%B1o%20de%20Datos.doc)
 
+#Entrega 3
+
+[Plan de Gestión de Proyecto](https://github.com/marcos09/CouchInn/blob/master/Plan%20de%20Gesti%C3%B3n%20de%20Proyecto%20(1).docx)

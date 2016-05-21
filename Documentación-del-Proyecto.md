@@ -17,6 +17,8 @@ _Contraseña enviada por slack_
 
 [Plan de Gestión de Proyecto](https://github.com/marcos09/CouchInn/blob/master/Plan%20de%20Gesti%C3%B3n%20de%20Proyecto%20(1).docx)
 
+[Re-entrega 3 ](https://github.com/marcos09/CouchInn/blob/master/Plan%20de%20Gesti%C3%B3n%20de%20Proyecto%20-%20Correcciones.docx)
+
 #Entrega 3
 
 [Entrega 4- Riesgos + Interfaces](https://github.com/marcos09/CouchInn/blob/master/Entrega%204.rar)

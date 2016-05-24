@@ -1,1 +1,21 @@
-Primera reunión
+# Primera reunión
+## Fecha 20/05/2016 11:00hs
+
+Lugar: Facultad de Informática UNLP.
+
+Sprint Planning Meeting Se realizó la reunion con el objetivo de empezar la planificación del primer sprint del proyecto. Teniendo el product backlog finalizado.
+
+Se realizó la puntuación de: 1. Agregar tipo de hospedaje (3) 2. Modificar tipo hospedaje(3) 3. Borrar tipo de hospedaje(5) 4. Listar tipos de hospedaje (2) 5. Ver listado de hospedajes (8) 6. Ver detalles hospedaje (3)
+
+En la reunión no se terminó aún de definir el sprint backlog, queda pendiente en la próxima reunión terminar de puntuar las historias a desarrollar en el sprint. Además de terminar la planificación del sprint queda determinar los encargados de resolver cada una de las historias.
+
+# Segunda reunión:
+Fecha 21/05/2016 11:00hs
+
+Se terminaron de puntuar las historias y de planificar el sprint. Ya se encuentra definida la parte inicial de la base de datos necesaria para poder completar las primeras tareas previstas. El equipo continua realizando las capacitaciones en Bootstrap y CodeIgniter. Queda pendiente el desarrollo de la interfaz de usuario y definir las responsabilidades de cada desarrollador.
+
+# Tercera reunión:
+Fecha 23/05/2016 10:30hs
+
+Se comenzó a desarrollar la funcionalidad del sistema. Se creó el formularios de registro de usuarios pero hubo problemas al querer cargar los datos del formulario en la BD. Dificultades a afontar: Cargar datos en la BD mediante formularios y definir interfaz de usuario. Se están intentando resolver los problemas de inserción en la BD.
+

@@ -19,3 +19,7 @@ Se terminaron de puntuar las historias y de planificar el sprint. Ya se encuentr
 
 Se comenzó a desarrollar la funcionalidad del sistema. Se creó el formularios de registro de usuarios pero hubo problemas al querer cargar los datos del formulario en la BD. Dificultades a afontar: Cargar datos en la BD mediante formularios y definir interfaz de usuario. Se están intentando resolver los problemas de inserción en la BD.
 
+# Cuarta reunión:
+### Fecha 24/05/2016 09:30hs
+
+Se definió en línea general el estilo de la interfaz, componentes de la misma, ubicación de los elementos. Se plantearon diferentes alternativas para la resolución del listado de couchs teniendo en cuenta el la foto que deberá llevar cada publicación en en listado(foto del couch o foto de Couchinn)

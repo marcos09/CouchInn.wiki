@@ -23,3 +23,8 @@ Se comenzó a desarrollar la funcionalidad del sistema. Se creó el formularios 
 ### Fecha 24/05/2016 09:30hs
 
 Se definió en línea general el estilo de la interfaz, componentes de la misma, ubicación de los elementos. Se plantearon diferentes alternativas para la resolución del listado de couchs teniendo en cuenta el la foto que deberá llevar cada publicación en en listado(foto del couch o foto de Couchinn)
+
+# Quinta reunión
+### Fecha 25/05/2016 11:00hs
+
+Se realizó la demostración del trabajo realizado hasta el momento. Se visualizaron los componentes por separado. Se comenzaron a integrar las funcionalidades paulatinamente al sistema general. Se realizó un análisis del trabajo realizado. Se viene trabajando en condiciones normales sin que hayan ocurrido riesgos. El sprint no lleva retrasos. Si no ocurren complicaciones el sprint se desarrollara sin problemas. Se definió la resolución de los problemas de Integridad Referencial. Se espera para la próxima reunión poder tener integradas en su totalidad las funcionalidades ya desarrolladas.

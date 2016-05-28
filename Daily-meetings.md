@@ -28,3 +28,8 @@ Se definió en línea general el estilo de la interfaz, componentes de la misma,
 ### Fecha 25/05/2016 11:00hs
 
 Se realizó la demostración del trabajo realizado hasta el momento. Se visualizaron los componentes por separado. Se comenzaron a integrar las funcionalidades paulatinamente al sistema general. Se realizó un análisis del trabajo realizado. Se viene trabajando en condiciones normales sin que hayan ocurrido riesgos. El sprint no lleva retrasos. Si no ocurren complicaciones el sprint se desarrollara sin problemas. Se definió la resolución de los problemas de Integridad Referencial. Se espera para la próxima reunión poder tener integradas en su totalidad las funcionalidades ya desarrolladas.
+
+# Quinta reunión
+### Fecha 25/05/2016 11:00hs
+
+Se verificó el progreso en el desarrollo. Se comprobaron las funcionalidades  Agregar tipos de couch(aún con errores), registrarse (faltan hacer algunas comprobaciones en JS del ingreso de datos), listar tipos de hospedaje, ver detalles de couch , ver listado de couchs disponibles (mejorar la presentacion y tamaño de la foto, gestionar la carga de fotos de la BD y mostrar una sola vez los couchs con múltiples fotos).

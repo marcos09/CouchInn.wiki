@@ -33,3 +33,8 @@ Se realizó la demostración del trabajo realizado hasta el momento. Se visualiz
 ### Fecha 27/05/2016 11:00hs
 
 Se verificó el progreso en el desarrollo. Se comprobaron las funcionalidades  Agregar tipos de couch(aún con errores), registrarse (faltan hacer algunas comprobaciones en JS del ingreso de datos), listar tipos de hospedaje, ver detalles de couch , ver listado de couchs disponibles (mejorar la presentacion y tamaño de la foto, gestionar la carga de fotos de la BD y mostrar una sola vez los couchs con múltiples fotos).
+
+# Septima reunión.
+### Fecha 29/05/2016 19:00hs
+
+Se terminó el registrar usuarios, el diseño de la página principal. Queda pendiente integrar las funcionalidades desarrolladas al sitio y gestionar los permisos de uso de las diferentes partes de la aplicación. Resta finalizar las operaciones ABM sobre los tipos de couchs y desarollar el "hacerse premium".

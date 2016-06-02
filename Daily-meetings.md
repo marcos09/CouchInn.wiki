@@ -38,3 +38,7 @@ Se verificó el progreso en el desarrollo. Se comprobaron las funcionalidades  A
 ### Fecha 29/05/2016 19:00hs
 
 Se terminó el registrar usuarios, el diseño de la página principal. Queda pendiente integrar las funcionalidades desarrolladas al sitio y gestionar los permisos de uso de las diferentes partes de la aplicación. Resta finalizar las operaciones ABM sobre los tipos de couchs y desarollar el "hacerse premium".
+
+# Octava reunión.
+
+Solamente falta desarollar la funcionalidad hacerse premium e integrar todo el sistema.Todas las demás funcionalidades están hechas. Falta corroborar su funcionamiento una vez que haya sido integrado todo para verificar que la integración no rompió nada. Queda ajustar algunos pequeños detalles de interface. 

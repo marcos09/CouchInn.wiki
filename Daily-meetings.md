@@ -66,7 +66,7 @@ Luego de un día de trabajo se completó la integración de las diferentes compo
 # Décimo tercera reunión
 ### Fecha 4/06/2016 03:01
 
-## Se terminó de desarrollar el sprint ## horas antes de la entrega el producto. Ya está desarrollado en su totalidad para la fecha pautada sin retrasos con toda la funcionalidad prevista. 
+Se terminó de desarrollar el sprint horas antes de la entrega el producto. Ya está desarrollado en su totalidad para la fecha pautada sin retrasos con toda la funcionalidad prevista. 
 
 
 

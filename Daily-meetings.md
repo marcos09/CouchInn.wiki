@@ -68,6 +68,17 @@ Luego de un día de trabajo se completó la integración de las diferentes compo
 
 Se terminó de desarrollar el sprint horas antes de la entrega el producto. Ya está desarrollado en su totalidad para la fecha pautada sin retrasos con toda la funcionalidad prevista. 
 
+# Primer Sprint:
+### Fecha 4/05/2016 09:30hs
+
+Se desarrollo con éxito el 1° sprint, el cliente aceptó todas las historias menos el registrarse que hay que cambiar la edad por la fecha de nacimiento y mostrar los carteles del resultado (registrado, mail repetido, etc).
+
+--------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------
+##Cambio de scrum master. Sale Marcos y entra ???
+--------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------
+
 
 
 

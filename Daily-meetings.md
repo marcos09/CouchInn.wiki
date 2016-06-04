@@ -40,5 +40,34 @@ Se verificó el progreso en el desarrollo. Se comprobaron las funcionalidades  A
 Se terminó el registrar usuarios, el diseño de la página principal. Queda pendiente integrar las funcionalidades desarrolladas al sitio y gestionar los permisos de uso de las diferentes partes de la aplicación. Resta finalizar las operaciones ABM sobre los tipos de couchs y desarollar el "hacerse premium".
 
 # Octava reunión.
+### Fecha 31/05/2016 09:30
+Solamente falta desarollar la funcionalidad hacerse premium,iniciar  e integrar todo el sistema.Todas las demás funcionalidades están hechas. Falta corroborar su funcionamiento una vez que haya sido integrado todo para verificar que la integración no rompió nada. Queda ajustar algunos pequeños detalles de interface. 
 
-Solamente falta desarollar la funcionalidad hacerse premium e integrar todo el sistema.Todas las demás funcionalidades están hechas. Falta corroborar su funcionamiento una vez que haya sido integrado todo para verificar que la integración no rompió nada. Queda ajustar algunos pequeños detalles de interface. 
+# Novena reunión.
+### Fecha 1/06/2016 12:30
+
+Se informó del trabajo realizado. Se terminó de realizar el ABM de tipos de couchs e iniciar sesión. Falta restringir las funcionalidades específicas para cada tipo de usuario. Queda pendiente realizar la suscripción a membrecía premium.
+
+# Decima reunión 
+### Fecha 2/06/2016 12:30
+
+Quedan 2 días para la realización del sprint. Se detectaron errores en el ABM tipos que deberán ser solucionados. 
+
+# Décimo primera reunión
+### Fecha 3/06/2016 11:00hs
+
+Se trabaja en la integración final del sistema. Surgen cambios de requerimientos que implican Mostrar el tipo de cada couch en sus detalles. Mostrar las preguntas y respuestas que recibió un couch. Realizar cambios en la forma de borrado de tipos aumentando la complejidad de la historia. Resta aún realizar los cambios y hacer el pago de membresía premium.
+
+# Décimo segunda reunión
+### Fecha 3/06/2016 21:00hs
+
+Luego de un día de trabajo se completó la integración de las diferentes componentes del sistema. Se realizan las pruebas sobre el mismo para intentar detectar errores previos a la 1° DEMO del producto.
+
+# Décimo tercera reunión
+### Fecha 4/06/2016 03:01
+
+## Se terminó de desarrollar el sprint ## horas antes de la entrega el producto. Ya está desarrollado en su totalidad para la fecha pautada sin retrasos con toda la funcionalidad prevista. 
+
+
+
+

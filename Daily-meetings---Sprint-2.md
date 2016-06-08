@@ -1,4 +1,9 @@
 # Primera reunión
-## Fecha 7/06/2016 22:00hs
+## Fecha 07/06/2016 22:00hs
 
-Se planificó el segundo sprint. Se realizó el puntaje de las siguientes Historias: - Restablecer contraseña (5) - Modificar mis datos (3) - Buscar couch (8) - Publicar couch (5) - Borrar couch (3) - Despublicar couch (1) - Modificar couch (5)
+Se planificó el segundo sprint. Se realizó la puntuación de las siguientes Historias: - Restablecer contraseña (5) - Modificar mis datos (3) - Buscar couch (8) - Publicar couch (5) - Borrar couch (3) - Despublicar couch (1) - Modificar couch (5)
+
+# Segunda reunión
+## Fecha 08/06/2016 11:00hs
+
+Se comenzó a definir quién desarrollará cada historia. Se definió cómo será el menú de las búsquedas. Además, se comenzó a desarrollar el restablecimiento de la contraseña. 

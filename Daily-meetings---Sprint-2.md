@@ -12,3 +12,8 @@ Se comenzó a definir quién desarrollará cada historia. Se definió cómo ser�
 ## Fecha 09/06/2016 11:00hs
 
 Se comenzó a desarrollar la publicación de un couch. Resta ver cómo se suben las fotos que se seleccionan. Además, se continúa desarrollando el restablecimiento de la contraseña, particularmente, el envío del mail.
+
+# Cuarta reunión
+## Fecha 10/06/2016 11:00hs
+
+Se definió cómo será el borrado y despublicación de un couch. Además, se realizó la puntuación de dos nuevas HU: - Ver reservas de mis couchs (3) y Solicitar un couch (3). Así, quedan definidas las historias a desarrollar en este sprint.

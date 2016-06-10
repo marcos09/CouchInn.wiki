@@ -6,4 +6,9 @@ Se planificó el segundo sprint. Se realizó la puntuación de las siguientes Hi
 # Segunda reunión
 ## Fecha 08/06/2016 11:00hs
 
-Se comenzó a definir quién desarrollará cada historia. Se definió cómo será el menú de las búsquedas. Además, se comenzó a desarrollar el restablecimiento de la contraseña. 
+Se comenzó a definir quién desarrollará cada historia. Se definió cómo será el menú de las búsquedas. Además, se comenzó a desarrollar el restablecimiento de la contraseña.
+
+# Tercera reunión
+## Fecha 09/06/2016 11:00hs
+
+Se comenzó a desarrollar la publicación de un couch. Resta ver cómo se suben las fotos que se seleccionan. Además, se continúa desarrollando el restablecimiento de la contraseña, particularmente, el envío del mail.

@@ -17,3 +17,8 @@ Se comenzó a desarrollar la publicación de un couch. Resta ver cómo se suben 
 ## Fecha 10/06/2016 11:00hs
 
 Se definió cómo será el borrado y despublicación de un couch. Además, se realizó la puntuación de dos nuevas HU: - Ver reservas de mis couchs (3) y Solicitar un couch (3). Así, quedan definidas las historias a desarrollar en este sprint.
+
+# Quinta reunión
+## Fecha 11/06/2016 11:00hs
+
+Se continúan desarrollando la publicación de un couch (Resta subir más de una foto) y el restablecimiento de  la contraseña (Resta ver el envío del mail). Además, se comenzó con la funcionalidad referida a modificar los datos de un usuario.

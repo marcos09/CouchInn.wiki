@@ -22,3 +22,8 @@ Se definió cómo será el borrado y despublicación de un couch. Además, se re
 ## Fecha 11/06/2016 11:00hs
 
 Se continúan desarrollando la publicación de un couch (Resta subir más de una foto) y el restablecimiento de  la contraseña (Resta ver el envío del mail). Además, se comenzó con la funcionalidad referida a modificar los datos de un usuario.
+
+# Sexta reunión
+## Fecha 13/06/2016 11:00hs
+
+Se comenzó con el desarrollo de la búsqueda de couchs. Se solucionó la búsqueda por un criterio, queda agregar el resto y combinarlos.

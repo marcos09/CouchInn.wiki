@@ -32,3 +32,8 @@ Se comenzó con el desarrollo de la búsqueda de couchs. Se solucionó la búsqu
 ## Fecha 14/06/2016 11:00hs
 
 Se lograron realizar las búsquedas por múltiples criterios y la publicación con más de una foto. Faltan detalles para terminar ambas historias.
+
+# Octava reunión
+## Fecha 15/06/2016 19:00hs
+
+Se completó la publicación de un couch: es posible subir hasta cuatro fotos, con menúes desplegables para seleccionar el lugar donde queda (provincia y localidad), un título, una descripción y la capacidad.

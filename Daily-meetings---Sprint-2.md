@@ -27,3 +27,8 @@ Se continúan desarrollando la publicación de un couch (Resta subir más de una
 ## Fecha 13/06/2016 11:00hs
 
 Se comenzó con el desarrollo de la búsqueda de couchs. Se solucionó la búsqueda por un criterio, queda agregar el resto y combinarlos.
+
+# Séptima reunión
+## Fecha 14/06/2016 11:00hs
+
+Se lograron realizar las búsquedas por múltiples criterios y la publicación con más de una foto. Faltan detalles para terminar ambas historias.

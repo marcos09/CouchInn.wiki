@@ -37,3 +37,8 @@ Se lograron realizar las búsquedas por múltiples criterios y la publicación c
 ## Fecha 15/06/2016 19:00hs
 
 Se completó la publicación de un couch: es posible subir hasta cuatro fotos, con menúes desplegables para seleccionar el lugar donde queda (provincia y localidad), un título, una descripción y la capacidad.
+
+# Novena reunión
+## Fecha 17/06/2016 18:00hs
+
+Se integraron la publicación y la búqueda de couchs. Se retomaron el restablecimiento de la contraseña y la modificación de los datos del usuario.

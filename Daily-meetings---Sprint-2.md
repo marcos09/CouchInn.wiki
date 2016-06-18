@@ -42,3 +42,8 @@ Se completó la publicación de un couch: es posible subir hasta cuatro fotos, c
 ## Fecha 17/06/2016 18:00hs
 
 Se integraron la publicación y la búqueda de couchs. Se retomaron el restablecimiento de la contraseña y la modificación de los datos del usuario.
+
+# Décima reunión
+## Fecha 18/06/2016 18:00hs
+
+Se comenzó a realizar el borrado y despublicación de los couchs, junto con la actualización de las barras de navegación de la vista de los detalles. Que será donde se podrán encontrar los botones 'Borrar' y 'Despublicar' (y posteriormente, 'Editar'), además de los que ya se encontraban hasta el momento: 'Reservar' y 'Volver', siempre dependiendo del usuario que se encuentre utilizando el sistema.

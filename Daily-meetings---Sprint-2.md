@@ -47,3 +47,8 @@ Se integraron la publicación y la búqueda de couchs. Se retomaron el restablec
 ## Fecha 18/06/2016 18:00hs
 
 Se comenzó a realizar el borrado y despublicación de los couchs, junto con la actualización de las barras de navegación de la vista de los detalles. Que será donde se podrán encontrar los botones 'Borrar' y 'Despublicar' (y posteriormente, 'Editar'), además de los que ya se encontraban hasta el momento: 'Reservar' y 'Volver', siempre dependiendo del usuario que se encuentre utilizando el sistema.
+
+# Décimo primera reunión
+## Fecha 19/06/2016 11:00hs
+
+Se terminó de realizar la despublicación y borrado de couchs, además de la solicitud de reserva. Resta integrar las funcionalidades.

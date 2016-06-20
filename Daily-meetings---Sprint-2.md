@@ -52,3 +52,8 @@ Se comenzó a realizar el borrado y despublicación de los couchs, junto con la 
 ## Fecha 19/06/2016 11:00hs
 
 Se terminó de realizar la despublicación y borrado de couchs, además de la solicitud de reserva. Resta integrar las funcionalidades.
+
+# Décimo segunda reunión
+## Fecha 20/06/2016 18:00hs
+
+Se terminó de realizar la modificación de un couch publicado, el restablecimiento de la contraseña, el solicitar couch y ver las reservas de los mismos. Queda, ahora, integrar todas las funcionalidades.

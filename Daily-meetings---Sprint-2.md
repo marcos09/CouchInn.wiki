@@ -57,3 +57,13 @@ Se terminó de realizar la despublicación y borrado de couchs, además de la so
 ## Fecha 20/06/2016 18:00hs
 
 Se terminó de realizar la modificación de un couch publicado, el restablecimiento de la contraseña, el solicitar couch y ver las reservas de los mismos. Queda, ahora, integrar todas las funcionalidades.
+
+# Décimo tercera reunión
+## Fecha 21/06/2016 14:00hs
+
+Se terminó de realizar la vista del perfil. Se integraron las funcionalidades hechas hasta el momento.
+
+# Décimo cuarta reunión
+## Fecha 22/06/2016 11:00hs
+
+Se modificó el registro del usuario, que fue rechazada por el cliente. Se deben verificar las fechas de la reserva, ya que al intentar reservar se produce un error.

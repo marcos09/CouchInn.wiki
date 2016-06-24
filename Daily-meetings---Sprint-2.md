@@ -67,3 +67,8 @@ Se terminó de realizar la vista del perfil. Se integraron las funcionalidades h
 ## Fecha 22/06/2016 11:00hs
 
 Se modificó el registro del usuario, que fue rechazada por el cliente. Se deben verificar las fechas de la reserva, ya que al intentar reservar se produce un error.
+
+# Décimo quinta reunión
+## Fecha 23/06/2016 18:00hs
+
+Se finalizó la vista de la sección mis reservas y se agregaron los criterios de búsqueda faltantes. Además, deben integrarse ambos al sistema.

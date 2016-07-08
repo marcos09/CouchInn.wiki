@@ -50,4 +50,9 @@ Se completó _Aceptar una solicitud de un couch:_ se podrá aceptar una solicitu
 
 Se comenzó con el desarrollo de _Conocer las ganancias entre dos fechas_.
 
+# Novena reunión
+## Fecha 08/07/2016 20:10hs
+
+Se completó _Rechazar una solicitud de un couch:_ la solicitud será rechazada por decisión del dueño del couch, como así también cuando se acepte una solicitud dentro del rango de fechas solicitado y el couch deje de estar disponible para reservas. 
+
 

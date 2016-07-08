@@ -36,10 +36,13 @@ las reservas que se les dio ACEPTAR en ese rango de fechas. Es decir que se debe
 
 Se comenzó las modificaciones correctas para dicha historia.
 
+# Séptima reunión
+## Fecha 07/07/2016 17:20hs
+
 Se comenzó a realizar _Puntuar un couch_, _Puntuar un visitante_, _Conocer la puntuación de un couch_, _Conocer la puntuación de otro usuario_.   
 
-# Septima reunión
-## Fecha 07/07/2016 
+# Octava reunión
+## Fecha 08/07/2016 17:04hs
 
 Se completó _Aceptar una solicitud de un couch:_ se podrá aceptar una solicitud que cumpla con una capacidad menor o igual a la capacidad máxima y con disponibilidad en las fechas que se solicitó.
 

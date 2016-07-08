@@ -8,6 +8,8 @@ Se planificó el tercer y último sprint. Se realizó la puntuación de las sigu
 
 Se comenzó a trabajar sobre las historias asignadas para el sprint. Además, se comenzó la modificación de historias anteriores para darle más sentido a la nueva funcionalidad.
 
+Comienzo de _Ver hospedajes donde me quedé._
+
 # Tercera reunión
 ## Fecha 03/07/2016 20:00hs
 

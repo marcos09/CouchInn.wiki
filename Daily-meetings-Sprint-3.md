@@ -11,23 +11,38 @@ Se comenzó a trabajar sobre las historias asignadas para el sprint. Además, se
 # Tercera reunión
 ## Fecha 03/07/2016 20:00hs
 
-Se comenzó a desarrollar las preguntas para un couch. Resta ver cómo se asigna a cada pregunta su respuesta con un único mensaje. 
+Se comenzó a desarrollar las _Preguntas para un couch_. Resta ver cómo se asigna a cada pregunta su respuesta con un único mensaje. 
 Además, se continúan modificando historias anteriores.
 
 # Cuarta reunión
 ## Fecha 04/07/2016 17:00hs
 
-Se logró realizar el reporte de "solicitudes aceptadas entre dos fechas" para el dueño del sistema. En la misma se muestra el couch, los usuarios involucrados (dueño del couch y el usuario que solicitó la reserva) y la fecha de la misma, desde que fecha fue solicitado hasta la fecha fin de reserva. 
+Se logró realizar el reporte de _Solicitudes aceptadas entre dos fechas_ para el dueño del sistema. En la misma se muestra el couch, los usuarios involucrados (dueño del couch y el usuario que solicitó la reserva) y la fecha de la misma, desde que fecha fue solicitado hasta la fecha fin de reserva. 
+
+Además se comenzó _Aceptar una solicitud de un couch_ y _Rechazar una solicitud de hospedaje_.
 
 # Quinta reunión
 ## Fecha 05/07/2016 18:25hs
 
-Se comenzó con el desarrollo de "Ver mis hospedajes". Resta agregar la opción publicar para los couchs que se encuentren despublicados para completar la funcionalidad de la misma. 
+Se comenzó con el desarrollo de _Ver mis hospedajes_. Resta agregar la opción publicar para los couchs que se encuentren despublicados para completar la funcionalidad de la misma. 
 
+Además se comenzó a desarrollar _Responder una pregunta sobre un couch disponible_.
+ 
 # Sexta reunión
 ## Fecha 06/07/2016 9:30hs
 
-Se nos notificó a cerca de cambios realizados para el reporte de "solicitudes aceptadas entre dos fechas". Deberá mostrar 
+Se nos notificó a cerca de cambios realizados para el reporte de _Solicitudes aceptadas entre dos fechas_. Deberá mostrar 
 las reservas que se les dio ACEPTAR en ese rango de fechas. Es decir que se debe guardar en la base la fecha en la que se acepta la reserva para poder realizar correctamente el reporte. 
 
-Se comenzó las modificaciones correctas para dicha historia. 
+Se comenzó las modificaciones correctas para dicha historia.
+
+Se comenzó a realizar _Puntuar un couch_, _Puntuar un visitante_, _Conocer la puntuación de un couch_, _Conocer la puntuación de otro usuario_.   
+
+# Septima reunión
+## Fecha 07/07/2016 
+
+Se completó _Aceptar una solicitud de un couch:_ se podrá aceptar una solicitud que cumpla con una capacidad menor o igual a la capacidad máxima y con disponibilidad en las fechas que se solicitó.
+
+Se comenzó con el desarrollo de _Conocer las ganancias entre dos fechas_.
+
+

@@ -24,5 +24,10 @@ Se logró realizar el reporte de "solicitudes aceptadas entre dos fechas" para e
 
 Se comenzó con el desarrollo de "Ver mis hospedajes". Resta agregar la opción publicar para los couchs que se encuentren despublicados para completar la funcionalidad de la misma. 
 
+# Sexta reunión
+## Fecha 06/07/2016 9:30hs
 
-_En el reporte de "solicitudes aceptadas entre dos fechas" tienen que mostrar las reservas que se les dio ACEPTAR en ese rango de fechas (es decir, van a tener que guardar en la base la fecha en la que se acepta la reserva)._
+Se nos notificó a cerca de cambios realizados para el reporte de "solicitudes aceptadas entre dos fechas". Deberá mostrar 
+las reservas que se les dio ACEPTAR en ese rango de fechas. Es decir que se debe guardar en la base la fecha en la que se acepta la reserva para poder realizar correctamente el reporte. 
+
+Se comenzó las modificaciones correctas para dicha historia. 

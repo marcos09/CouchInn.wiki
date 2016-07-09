@@ -55,4 +55,19 @@ Se comenzó con el desarrollo de _Conocer las ganancias entre dos fechas_.
 
 Se completó _Rechazar una solicitud de un couch:_ la solicitud será rechazada por decisión del dueño del couch, como así también cuando se acepte una solicitud dentro del rango de fechas solicitado y el couch deje de estar disponible para reservas. 
 
+# Décima reunión
+## Fecha 09/07/2016 16:20hs
+
+Se arreglaron detalles de la historia _Ver hospedajes donde me quedé_ dando fin a la misma. En la vista es posible visualizar los couchs donde se alojó el usuario, con la opción "ver detalles" y "puntuar couch".
+
+Se terminó de realizar _Conocer solicitudes aceptadas_, el admin podrá tener un registro activo sobre todas las solicitudes que hayan sido aceptadas. Cuenta con la búsqueda entre dos fechas y tener una vista de las solicitudes acotadas a dicho rango.
+
+Se finalizó _Conocer las ganancias entre dos fechas_, en esta vista el admin podrá visualizar de manera clara información acerca de las ganancias. Info visible: **fecha de pago**, **Número de tarjeta**, **Usuario**, **Monto abonado**.
+También estará visible el **Total de ganancias**. En todo momento se podrá optar por una búsqueda acotada entre dos fechas. 
+
+ 
+
+ 
+
+
 

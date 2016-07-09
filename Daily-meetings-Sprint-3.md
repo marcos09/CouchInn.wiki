@@ -55,6 +55,8 @@ Se comenzó con el desarrollo de _Conocer las ganancias entre dos fechas_.
 
 Se completó _Rechazar una solicitud de un couch:_ la solicitud será rechazada por decisión del dueño del couch, como así también cuando se acepte una solicitud dentro del rango de fechas solicitado y el couch deje de estar disponible para reservas. 
 
+Se finalizó _Ver mis couchs_ se puede visualizar todos los couchs que le pertenezcan a un usuario. Ya sea publicado, o despublicado. Los couchs que tengan estado despublicado tendrán la opción "Publicar". Todos podrán acceder a "Ver detalles".
+
 # Décima reunión
 ## Fecha 09/07/2016 16:20hs
 
@@ -65,7 +67,11 @@ Se terminó de realizar _Conocer solicitudes aceptadas_, el admin podrá tener u
 Se finalizó _Conocer las ganancias entre dos fechas_, en esta vista el admin podrá visualizar de manera clara información acerca de las ganancias. Info visible: **fecha de pago**, **Número de tarjeta**, **Usuario**, **Monto abonado**.
 También estará visible el **Total de ganancias**. En todo momento se podrá optar por una búsqueda acotada entre dos fechas. 
 
- 
+# Décima primera reunión
+## Fecha 09/07/2016 20:05hs
+
+Se finalizó _Hacer una pregunta sobre un couch_ y _Responder una pregunta_. Podrán hacer una pregunta los usuarios sobre los couchs que no hayan sido publicados por ellos. Las respuestas serán UNICAS y solamente tiene el derecho de responder el dueño del couch. 
+
 
  
 

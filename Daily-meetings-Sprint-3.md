@@ -1,3 +1,5 @@
+![Hasta acá llegamos con el desarrollo de CouchInn. Itt se lo agradece](https://github.com/marcos09/CouchInn/blob/master/images/couchinn.png)
+
 # Primera reunión
 ## Fecha 01/07/2016 11:00hs
 
@@ -81,4 +83,6 @@ Las puntuaciones de cada couch estarán visibles en los detalles. No se verá ca
  
 
 
+![](https://github.com/marcos09/CouchInn/blob/master/images/itt.jpg) 
+# Gracias por confiar en Itt.
 

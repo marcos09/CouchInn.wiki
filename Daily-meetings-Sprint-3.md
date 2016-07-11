@@ -84,5 +84,5 @@ Las puntuaciones de cada couch estarán visibles en los detalles. No se verá ca
 
 
 ![](https://github.com/marcos09/CouchInn/blob/master/images/itt.jpg) 
-# Gracias por confiar en Itt.
+> Gracias por confiar en Itt.
 

@@ -77,7 +77,7 @@ Se finalizó _Hacer una pregunta sobre un couch_ y _Responder una pregunta_. Pod
 # Décima segunda reunión
 ## Fecha 10/07/2016 21:30hs
 
-Se terminaron de desarrollar las historias _Puntuar un couch_, _Puntuar un usuario_, _Conocer la puntuación de un couch_, _Conocer la puntuación de un usuario_. Las puntuaciones a couch y usuarios estarán activas para los couchs donde un usuario se haya alojado, una vez finalizada la estadía. El mismo podrá puntuar al couch, o el couch puntuar a un usuario. AMBOS SON OPCIONALES.
+Se terminaron de desarrollar las historias _Puntuar un couch_, _Puntuar un usuario_, _Conocer la puntuación de un couch_, _Conocer la puntuación de un usuario_. Las puntuaciones a couch y usuarios estarán activas para los couchs donde un usuario se haya alojado, una vez finalizada la estadía. El mismo podrá puntuar al couch, o el couch puntuar a un usuario. **Ambos son opcionales**.
 
 Las puntuaciones de cada couch estarán visibles en los detalles. No se verá cada puntuación, sino que un promedio de los puntajes obtenidos. Mientras que las puntuaciones de los usuarios serán utilizadas de referencia en la vista de "Mis Reservas" 
  

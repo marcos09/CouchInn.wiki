@@ -79,9 +79,19 @@ Se finalizó _Hacer una pregunta sobre un couch_ y _Responder una pregunta_. Pod
 
 Se terminaron de desarrollar las historias _Puntuar un couch_, _Puntuar un usuario_, _Conocer la puntuación de un couch_, _Conocer la puntuación de un usuario_. Las puntuaciones a couch y usuarios estarán activas para los couchs donde un usuario se haya alojado, una vez finalizada la estadía. El mismo podrá puntuar al couch, o el couch puntuar a un usuario. **Ambos son opcionales**.
 
-Las puntuaciones de cada couch estarán visibles en los detalles. No se verá cada puntuación, sino que un promedio de los puntajes obtenidos. Mientras que las puntuaciones de los usuarios serán utilizadas de referencia en la vista de "Mis Reservas" 
- 
+Las puntuaciones de cada couch estarán visibles en los detalles. No se verá cada puntuación, sino que un promedio de los puntajes obtenidos. Mientras que las puntuaciones de los usuarios serán utilizadas de referencia en la vista de "Mis Reservas". 
 
+# Décima tercera reunión
+## Fecha 11/07/2016 11:00hs
+
+Se nos informó acerca de cambios a realizar para la historia de _"Mis Reservas"_ en la misma una vez aceptada una reserva no se deberá poder realizar más nada. Exponiendo los datos de contacto de quién solicitó el couch. 
+
+Se comenzó a trabajar sobre los cambios, a demás de pulir detalles en las historias _Puntuar un couch_ y _Conocer puntuación de un usuario_ y _Conocer las ganancias entre dos fechas_.
+
+# Décima cuarta reunión
+## Fecha 12/07/2016 20:00hs
+
+Se comenzó a desarrollar _Ver los datos de contacto de otro usuario registrado_. 
 
 ![](https://github.com/marcos09/CouchInn/blob/master/images/itt.jpg) 
 > Gracias por confiar en Itt.

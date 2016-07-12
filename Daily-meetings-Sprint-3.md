@@ -93,6 +93,8 @@ Se comenzó a trabajar sobre los cambios, a demás de pulir detalles en las hist
 
 Se comenzó a desarrollar _Ver los datos de contacto de otro usuario registrado_. 
 
+Además _Ver mis solicitudes aceptadas_ donde se listarán todos los couchs que hayan aceptado la reserva entre ciertas fechas y junto a la información del couch será visible la información de contacto del dueño del couch. 
+
 
 ![](https://github.com/marcos09/CouchInn/blob/master/images/itt.jpg) 
 > Gracias por confiar en Itt.

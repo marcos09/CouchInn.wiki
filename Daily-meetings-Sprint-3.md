@@ -93,6 +93,7 @@ Se comenzó a trabajar sobre los cambios, a demás de pulir detalles en las hist
 
 Se comenzó a desarrollar _Ver los datos de contacto de otro usuario registrado_. 
 
+
 ![](https://github.com/marcos09/CouchInn/blob/master/images/itt.jpg) 
 > Gracias por confiar en Itt.
 

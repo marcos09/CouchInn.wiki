@@ -102,6 +102,12 @@ Se finalizó _"Mis reservas"_, luego de un arduo trabajo de modificación. Las r
 
 Se trabajó sobre _Puntuar un couch_ para que sea posible puntuar de todas maneras un couch en el que me alojé más de una vez. 
 
+# Décima sexta reunión
+## Fecha 13/07/2016 20:00hs
+
+Se modificaron los headers correspondientes para los usuarios premium, free y admin. Se simplificó el acceso a las vistas asignadas al tercer y último sprint. 
+
+Se desarrolló _Conocer mis solicitudes_: listado de las reservas que realizó un usuario. Será posible visualizar las solicitudes PENDIENTES, ACEPTADAS (con el plus de _Ver datos de contacto_) y RECHAZADAS.
 
 ![](https://github.com/marcos09/CouchInn/blob/master/images/itt.jpg) 
 > Gracias por confiar en Itt.

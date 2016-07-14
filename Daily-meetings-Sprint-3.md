@@ -95,6 +95,13 @@ Se comenzó a trabajar sobre los cambios, a demás de pulir detalles en las hist
 
 Se comenzó a desarrollar _Ver mis solicitudes aceptadas_ donde se listarán todos los couchs que hayan aceptado la reserva entre ciertas fechas y junto a la información del couch será visible la información de contacto del dueño del couch. 
 
+# Décima quinta reunión
+## Fecha 13/07/2016 17:10hs
+
+Se finalizó _"Mis reservas"_, luego de un arduo trabajo de modificación. Las reservas `aceptadas` solamente podrán ser *canceladas*, y será posible visualizar los datos de contacto de los usuarios, una vez cancelada la reserva no se dispondrá de acciones a realizar. Las reservas `pendientes` podrán ser *aceptadas* o *rechazadas*. Las reservas que hayan sido `rechazadas automáticamente por superposición de fechas` una vez que esté disponible la fecha podrán ser *aceptadas*. Mientras que las `reservas rechazadas por decisión propia` no tendrán acciones disponibles. 
+
+Se trabajó sobre _Puntuar un couch_ para que sea posible puntuar de todas maneras un couch en el que me alojé más de una vez. 
+
 
 ![](https://github.com/marcos09/CouchInn/blob/master/images/itt.jpg) 
 > Gracias por confiar en Itt.

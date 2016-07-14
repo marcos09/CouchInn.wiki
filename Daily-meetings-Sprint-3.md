@@ -107,7 +107,7 @@ Se trabajó sobre _Puntuar un couch_ para que sea posible puntuar de todas maner
 
 Se modificaron los headers correspondientes para los usuarios premium, free y admin. Se simplificó el acceso a las vistas asignadas al tercer y último sprint. 
 
-Se desarrolló _Conocer mis solicitudes_: listado de las reservas que realizó un usuario. Será posible visualizar las solicitudes PENDIENTES, ACEPTADAS (con el plus de _Ver datos de contacto_) y RECHAZADAS.
+Se desarrolló _Conocer mis solicitudes_: listado de las reservas que realizó un usuario. Será posible visualizar las solicitudes PENDIENTES, ACEPTADAS (con el plus de _Ver datos de contacto_), RECHAZADAS y PUNTUADAS.
 
 ![](https://github.com/marcos09/CouchInn/blob/master/images/itt.jpg) 
 > Gracias por confiar en Itt.
